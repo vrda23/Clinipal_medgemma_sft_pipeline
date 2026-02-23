@@ -12,7 +12,7 @@ Supervised fine-tuning pipeline for [MedGemma-27B-IT](https://huggingface.co/goo
 | Synthetic training data (350 cases) | [Vrda/synthetic-medical-mistakes-dataset](https://huggingface.co/datasets/Vrda/synthetic-medical-mistakes-dataset) |
 | Real-world evaluation data (100 cases) | [Vrda/real-world-medical-mistakes-dataset](https://huggingface.co/datasets/Vrda/real-world-medical-mistakes-dataset) |
 | Full application (frontend + backend) | [IvanLuksic/medgemma-next](https://github.com/IvanLuksic/medgemma-next) |
-| Technical report | [TECHNICAL_REPORT.md](https://github.com/IvanLuksic/medgemma-next/blob/updates/TECHNICAL_REPORT.md) |
+| Technical report | [TECHNICAL_REPORT.md](./TECHNICAL_REPORT.md) |
 
 ## Training Details
 
