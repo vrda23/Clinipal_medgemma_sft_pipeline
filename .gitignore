@@ -1,0 +1,36 @@
+# Training outputs
+outputs/
+*.zip
+*.tar.gz
+
+# Dataset files (download from HuggingFace)
+sft_dataset.jsonl
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+training.log
+wandb/
+wandb_output/
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
